@@ -1,1 +1,1 @@
-Welcome to the Firebase-Api-Encapsulation wiki!
+# Firebase-Api-Encapsulation
