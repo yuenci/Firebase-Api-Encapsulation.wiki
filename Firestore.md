@@ -2,7 +2,7 @@
 
 ## Data Model
 
-![img](README/structure-data.png)
+![structure-data](https://github.com/yuenci/Firebase-Api-Encapsulation/blob/master/README/structure-data.png)
 
 https://firebase.google.com/docs/firestore/data-model
 
