@@ -36,6 +36,7 @@ fbAuth.register(email, password).then((user) => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/start?authuser=0#sign_up_new_users
 
 ### Login
 ```js
@@ -45,6 +46,7 @@ fbAuth.register(email, password).then((user) => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/start?authuser=0#sign_in_existing_users
 
 ### Send verification email
 ```js
@@ -54,6 +56,7 @@ fbAuth.sendEmailVerification().then(() => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/manage-users?authuser=0#send_a_user_a_verification_email
 
 ### Send password reset email
 ```js
@@ -63,6 +66,7 @@ fbAuth.sendEmailVerification().then((res) => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/manage-users?authuser=0#send_a_password_reset_email
 
 ### Log out
 ```js
@@ -72,6 +76,7 @@ fbAuth.logout().then((res) => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/password-auth?authuser=0#next_steps
 
 ### Get user info
 ```js
@@ -81,6 +86,7 @@ fbAuth.getUserInfo().then((userInfo) => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/manage-users?authuser=0#get_a_users_profile
 
 ### Update user info
 ```js
@@ -96,6 +102,7 @@ fbAuth.updateUserInfo(data).then((user) => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/manage-users?authuser=0#update_a_users_profile
 
 ### Update password
 ```js
@@ -106,6 +113,7 @@ fbAuth.updatePassword(password).then((res) => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/manage-users?authuser=0#set_a_users_password
 
 ### Delete Account
 ```js
@@ -115,6 +123,7 @@ fbAuth.deleteAccount().then(() => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/manage-users?authuser=0#delete_a_user
 
 ### Reauthenticate
 ```js
@@ -124,3 +133,4 @@ fbAuth.reauthenticate(password).then(() => {
         console.log(error);
     });
 ```
+https://firebase.google.com/docs/auth/web/manage-users?authuser=0#re-authenticate_a_user
