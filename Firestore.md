@@ -263,3 +263,5 @@ let data = await fbStore.query("users", queries, order)
 
 // output is array
 ```
+
+## Python Version
