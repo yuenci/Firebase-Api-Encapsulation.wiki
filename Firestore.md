@@ -57,26 +57,25 @@ users = {
 ```js
 import { FBStore } from "./storageHandle.js";
 import { FBStorage } from "./storageHandle.js"
-import { firebaseConfig } from "./config.js";
 ```
 4. Init Fairbase object:
 ```js
 // for  Cloud Firestore service
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 
 // for Firestore Storage service
-const fbStorage = new FBStorage(firebaseConfig);
+const fbStorage = new FBStorage();
 ```
 
 5. Configure Fairbase object:
 ```js
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 fbStore.isMerge = true;
 fbStore.debug = false;
 ```
 6. Call Fairbase object methods
 ```js
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 
 const user = {
     name: "innis",
@@ -89,7 +88,7 @@ fbStore.write("users", user);
 
 ### Usage
 ```js
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 fbStore.isMerge = true;
 fbStore.debug = false;
 fbStore.useCache = true;
@@ -155,7 +154,7 @@ Set `true`, all request details and request results will be loged
 `useCache`
 Default value is `true`. Because firebase has a limit on the number of reads and writes, it is very important to use caching mechanism for reading collection, which consumes a lot of reading and writing. So FBStore will keep cache after call readCollection() method everytime
 ```
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 let data = fbStore.readCollection("users")
 
 let cache = fbStore.cache.users
@@ -170,7 +169,7 @@ const user = {
     gender: "male"
 };
 
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 let docID= await fbStore.write("users", user);
 console.log(docID)
 
@@ -184,7 +183,7 @@ const user = {
     gender: "male"
 };
 
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 let res = await fbStore.write("users", user, 11);
 console.log(res)
 
@@ -201,7 +200,7 @@ const user = {
     gender: "male"
 };
 
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 let res = await fbStore.update("users", user, 11);
 console.log(res)
 // true
@@ -212,7 +211,7 @@ https://firebase.google.com/docs/firestore/manage-data/add-data?authuser=0#updat
 
 #### Delete
 ```js
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 let res = awaitfbStore.delete("users", 1111);
 console.log(res)
 
@@ -221,14 +220,14 @@ console.log(res)
 
 #### ReadDocument
 ```js
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 const data = fbStore.readDocument("users", 1111)
 ```
 
 
 #### ReadCollection
 ```js
-const fbStore = new FBStore(firebaseConfig);
+const fbStore = new FBStore();
 const data = fbStore.readCollection("users")
 ```
 
