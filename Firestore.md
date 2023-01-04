@@ -51,7 +51,7 @@ users = {
 
 2. Go to [firbase console](https://console.firebase.google.com/) find your firebaseConfig and copy to [config.js](./JavaScript%20version/config.js)
 
-![1672517051620](image/README/1672517051620.png)
+![image](https://user-images.githubusercontent.com/33682384/210493388-666dddb8-1195-4c00-bdc2-53c88a719291.png)
 
 3. import them to your script file:
 ```js
