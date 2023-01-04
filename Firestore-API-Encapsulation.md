@@ -272,4 +272,13 @@ let data = await fbStore.query("users", queries, order)
 // output is array
 ```
 
+#### uses cache
+```js
+fbStore.readCollection("users").then(() => {
+        fbStore.getCache("users").then((data) => {
+            console.log(data);
+        });
+    });
+```
+
 ## Python Version
