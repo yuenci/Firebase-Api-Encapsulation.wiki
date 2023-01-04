@@ -92,9 +92,10 @@ https://firebase.google.com/docs/auth/web/manage-users?authuser=0#get_a_users_pr
 ```js
 let data = {
         displayName: "innis",
-        phoneNumber: "0912345678",
+        //phoneNumber: "0912345678",
         photoURL: "url",
     }
+// update profile can't update phoneNumber, need to use phone auth
 
 fbAuth.updateUserInfo(data).then((user) => {
         console.log(user);
