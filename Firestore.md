@@ -92,6 +92,7 @@ fbStore.write("users", user);
 const fbStore = new FBStore(firebaseConfig);
 fbStore.isMerge = true;
 fbStore.debug = false;
+fbStore.useCache = true;
 ```
 `isMerge`:
 Used to control the behavior when overwriting the same file.
@@ -151,6 +152,14 @@ Output the request details for each firebase in the console
 Default value is `false`, close log detail
 Set `true`, all request details and request results will be loged
 
+`useCache`
+Default value is `true`. Because firebase has a limit on the number of reads and writes, it is very important to use caching mechanism for reading collection, which consumes a lot of reading and writing. So FBStore will keep cache after call readCollection() method everytime
+```
+const fbStore = new FBStore(firebaseConfig);
+let data = fbStore.readCollection("users")
+
+let cache = fbStore.cache.users
+```
 
 #### Write
 Use the automatically generated id
