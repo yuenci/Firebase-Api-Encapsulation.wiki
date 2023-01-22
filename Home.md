@@ -304,7 +304,7 @@ fbAuth.logout().then((res) => {
 ```
 https://firebase.google.com/docs/auth/web/password-auth?authuser=0#next_steps
 
-### Get user info
+### Get user info(Abandoned)
 ```js
 fbAuth.getUserInfo().then((userInfo) => {
         console.log(userInfo);
@@ -314,6 +314,15 @@ fbAuth.getUserInfo().then((userInfo) => {
 ```
 https://firebase.google.com/docs/auth/web/manage-users?authuser=0#get_a_users_profile
 
+### Get current user
+```js
+fbAuth.getCurrentUser().then((user) => {
+        console.log(user);
+    }).catch((error) => {
+        console.log(error);
+    });
+
+```
 ### Update user info
 ```js
 let data = {
