@@ -281,4 +281,17 @@ fbStore.readCollection("users").then(() => {
     });
 ```
 
+#### Array
+```js
+fbStore.addArrayElement("users","Innis","tags","coding").then((res) => {}
+    if(res) console.log("done)
+)
+
+fbStore.removeArrayElement("users","Innis","tags","coding").then((res) => {}
+    if(res) console.log("done)
+)
+
+```
+
+
 ## Python Version
